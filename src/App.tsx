@@ -5,6 +5,7 @@ import Home from "./site/home";
 import About from "./site/about";
 import Services from "./site/services";
 import Contact from "./site/contact";
+import Blog from "./site/Blog";
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/blog" element={<Blog />} />
           </Routes>
         </div>
 
